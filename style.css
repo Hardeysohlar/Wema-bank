@@ -1,0 +1,100 @@
+.bank{
+    top: 0%;
+    left: 0%;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+.pan{
+    top: 0%;
+    left: 0%;
+    position: absolute;
+    height: 100%;
+    width: 69.9%;
+    margin-left: 1%;
+    background-color: rgb(229, 229, 241);
+}
+.fan{
+    margin-left: 90%;
+    margin-top: 2%;
+}
+.parent{
+    position: absolute;
+    height: 69.7%;
+    width: 375px;
+    background-color:rgb(229, 229, 241);
+    margin-top: 3%;
+    margin-left: 0.5%;
+}
+.parent1{
+    width: 350px;
+    margin-top: -15%;
+    margin-left: 2%;
+    background-color: rgb(191, 229, 236);
+    border: 0;
+    border-color: rgb(191, 229, 236);
+    height: 26px;
+    width: 350px;
+}
+.fan1{
+    font-size: 15px;
+    color: rgb(141, 148, 153);
+    margin-left: 50%;
+}
+.parent2{
+    font-size: 15px;
+    color: rgb(141, 148, 153);
+    margin-left: 9%;
+}
+.form{
+    position: absolute;
+    height: 75%;
+    width: 375px;
+    background-color:rgb(229, 229, 241);
+    margin-top: 3%;
+    margin-left: 0.5%;
+}
+.form1{
+    width: 350px;
+    margin-top: -15%;
+    margin-left: 2%;
+    background-color: rgb(191, 229, 236);
+    border: 0;
+    border-color: rgb(191, 229, 236);
+    height: 26px;
+    width: 350px;
+}
+.form2{
+    margin-left: 2%;
+    color: rgb(212, 59, 59);
+    font-size: 17px;
+    text-decoration: none;
+}
+.form3{
+    width: 361px;
+    height: 30px;
+    margin-left: 2%;
+    background-color: rgb(212, 59, 59);
+    color: white;
+    font-size: 13px;
+    border-color: rgb(212, 59, 59);
+}
+.form4{
+    margin-left: 2%;
+    color: rgb(212, 59, 59);
+    font-size: 14px;
+    text-decoration: none;
+}
+.form5{
+    font-size: 13.6px;
+    color: rgb(58, 48, 48);
+}
+.form6{
+    text-decoration:  none;
+    color: rgb(212, 59, 59);
+}
+.form8{
+    color:  rgb(58, 48, 48); 
+    margin-left: 35%; 
+    font-size: 13.6px;
+}
